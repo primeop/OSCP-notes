@@ -1,0 +1,1 @@
+nmap -p 135,445 — script smb-vuln*,smb-check-vulns — script-args=unsafe=1 -oN nmap-smb.txt 192.168.123.40
